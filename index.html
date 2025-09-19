@@ -616,7 +616,7 @@
                             content = `<span class="today" aria-label="Hoje">${diaAtual}</span>`;
                         }
 
-                        html += `<td class="${classe}" onclick="mostrarAlertaDia('${classe}', ${diaAtual})" aria-label="Dia ${diaAtual} - ${classe === 'alternado1' ? 'Parte Baixa' : 'Parte Alta'}">${content}</td>`;
+                        html += `<td class="${classe}" onclick="mostrarAlertaDia('${classe}', ${diaAtual})" aria-label="Dia ${diaAtual} - ${classe === 'alternado1' ? 'em sua Casa' : 'em sua Casa'}">${content}</td>`;
                         diaAtual++;
                     }
                 }
